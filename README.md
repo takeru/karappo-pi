@@ -33,7 +33,7 @@ karappo> tetris（階段 6 段目：揃った列を消す）
 | 役 | 機械 | すること |
 |---|---|---|
 | 脳 | GTX 1080 Ti 機（llama.cpp） | アセンブリを書く。例外を読んで直す |
-| 司令塔 | Mac M3 24GB（MLX） | アセンブル、お題と採点、記録、夜の学習 |
+| 司令塔 | MacBook Air M3 24GB（MLX） | アセンブル、お題と採点、記録、夜の学習 |
 | 体 | Raspberry Pi 3 → あとで Pi 4 | Linux なしで実行して、例外を返す |
 
 - 体の土台は、自作の Rust 製 OS **my-rust-raspi-os**（Zenn の本「ベリとクロウのOS自作」の題材）
